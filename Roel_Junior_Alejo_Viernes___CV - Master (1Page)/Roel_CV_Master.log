@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.30)  7 DEC 2026 01:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.30)  7 DEC 2026 01:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/rjvie/OneDrive/Desktop/CV Edit Files/Roel_Junior_Alejo_Viernes___CV - Master (1Page)/Roel_CV_S.tex"
-(c:/Users/rjvie/OneDrive/Desktop/CV Edit Files/Roel_Junior_Alejo_Viernes___CV - Master (1Page)/Roel_CV_S.tex
+**"c:/Users/rjvie/OneDrive/Desktop/CV Edit Files/Roel_Junior_Alejo_Viernes___CV - Master (1Page)/Roel_CV_Master.tex"
+(c:/Users/rjvie/OneDrive/Desktop/CV Edit Files/Roel_Junior_Alejo_Viernes___CV - Master (1Page)/Roel_CV_Master.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -309,8 +309,8 @@ Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 LaTeX Font Info:    Trying to load font information for T1+qhv on input line 116.
  (C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex/latex/tex-gyre\t1qhv.fd
 File: t1qhv.fd 2009/09/25 v1.2 font definition file for T1/qhv
-)) (Roel_CV_S.aux)
-\openout1 = `Roel_CV_S.aux'.
+)) (Roel_CV_Master.aux)
+\openout1 = `Roel_CV_Master.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 104.
 LaTeX Font Info:    ... okay on input line 104.
@@ -345,9 +345,9 @@ LaTeX Font Info:    ... okay on input line 104.
 \everyMPtoPDFconversion=\toks30
 )
 Package hyperref Info: Link coloring OFF on input line 104.
- (Roel_CV_S.out) (Roel_CV_S.out)
+ (Roel_CV_Master.out) (Roel_CV_Master.out)
 \@outlinefile=\write3
-\openout3 = `Roel_CV_S.out'.
+\openout3 = `Roel_CV_Master.out'.
 
 \c@mv@tabular=\count309
 \c@mv@boldtabular=\count310
@@ -391,24 +391,24 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 
 [1
 
-{C:/Users/rjvie/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ec.enc}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free2.enc}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fira/fir_i3ioen.enc}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free1.enc}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc}] (Roel_CV_S.aux)
+{C:/Users/rjvie/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ec.enc}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free2.enc}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fira/fir_i3ioen.enc}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free1.enc}{C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc}] (Roel_CV_Master.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
-Package rerunfilecheck Info: File `Roel_CV_S.out' has not changed.
+Package rerunfilecheck Info: File `Roel_CV_Master.out' has not changed.
 (rerunfilecheck)             Checksum: BBFD851198F7B4BBABD7E835998E58A2;489.
  ) 
 Here is how much of TeX's memory you used:
  15111 strings out of 467871
- 264362 string characters out of 5418376
- 685795 words of memory out of 5000000
+ 264462 string characters out of 5418376
+ 685820 words of memory out of 5000000
  43769 multiletter control sequences out of 15000+600000
  666735 words of font info for 75 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,11n,79p,723b,496s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,11n,79p,728b,496s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/fira/FiraMono-Regular.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Brands-Regular.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-gyre/qhvb.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-gyre/qhvr.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-gyre/qhvri.pfb>
-Output written on Roel_CV_S.pdf (1 page, 145844 bytes).
+Output written on Roel_CV_Master.pdf (1 page, 145844 bytes).
 PDF statistics:
  82 PDF objects out of 1000 (max. 8388607)
  7 named destinations out of 1000 (max. 500000)

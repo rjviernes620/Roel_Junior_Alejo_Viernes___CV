@@ -1,7 +1,7 @@
 PWD c:\Users\rjvie\OneDrive\Desktop\CV Edit Files\Roel_Junior_Alejo_Viernes___CV - Master (1Page)
 INPUT C:\Users\rjvie\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\rjvie\OneDrive\Desktop\CV Edit Files\Roel_Junior_Alejo_Viernes___CV - Master (1Page)\Roel_CV_S.tex
-OUTPUT Roel_CV_S.log
+INPUT c:\Users\rjvie\OneDrive\Desktop\CV Edit Files\Roel_Junior_Alejo_Viernes___CV - Master (1Page)\Roel_CV_Master.tex
+OUTPUT Roel_CV_Master.log
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\latex\base\size11.clo
@@ -159,21 +159,21 @@ INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\latex\tex-gyre\t1qhv.fd
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\latex\tex-gyre\t1qhv.fd
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\latex\tex-gyre\t1qhv.fd
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\tfm\public\tex-gyre\ec-qhvr.tfm
-INPUT .\Roel_CV_S.aux
-INPUT .\Roel_CV_S.aux
-INPUT Roel_CV_S.aux
-OUTPUT Roel_CV_S.aux
+INPUT .\Roel_CV_Master.aux
+INPUT .\Roel_CV_Master.aux
+INPUT Roel_CV_Master.aux
+OUTPUT Roel_CV_Master.aux
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
-INPUT .\Roel_CV_S.out
-INPUT .\Roel_CV_S.out
-INPUT Roel_CV_S.out
-INPUT Roel_CV_S.out
-OUTPUT Roel_CV_S.pdf
-INPUT .\Roel_CV_S.out
-INPUT .\Roel_CV_S.out
-OUTPUT Roel_CV_S.out
+INPUT .\Roel_CV_Master.out
+INPUT .\Roel_CV_Master.out
+INPUT Roel_CV_Master.out
+INPUT Roel_CV_Master.out
+OUTPUT Roel_CV_Master.pdf
+INPUT .\Roel_CV_Master.out
+INPUT .\Roel_CV_Master.out
+OUTPUT Roel_CV_Master.out
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\tfm\public\tex-gyre\ec-qhvb.tfm
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\tfm\public\tex-gyre\ec-qhvb.tfm
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\tfm\public\tex-gyre\ec-qhvr.tfm
@@ -228,9 +228,9 @@ INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\tfm\public\fira\FiraMon
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\fira\fir_i3ioen.enc
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\fontawesome5\fa5free1.enc
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\fontawesome5\fa5brands0.enc
-INPUT Roel_CV_S.aux
-INPUT .\Roel_CV_S.out
-INPUT .\Roel_CV_S.out
+INPUT Roel_CV_Master.aux
+INPUT .\Roel_CV_Master.out
+INPUT .\Roel_CV_Master.out
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\type1\public\fira\FiraMono-Regular.pfb
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\type1\public\fira\FiraMono-Regular.pfb
 INPUT C:\Users\rjvie\AppData\Local\Programs\MiKTeX\fonts\type1\public\fontawesome5\FontAwesome5Brands-Regular.pfb
