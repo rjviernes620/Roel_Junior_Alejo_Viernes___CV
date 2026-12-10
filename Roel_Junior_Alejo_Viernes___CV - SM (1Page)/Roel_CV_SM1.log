@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.30)  7 DEC 2026 02:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.30)  10 DEC 2026 02:13
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -376,13 +376,13 @@ LaTeX Font Info:    Trying to load font information for U+fontawesomebrands0 on 
 LaTeX Font Info:    Font shape `U/fontawesomebrands0/solid/n' in size <10> not available
 (Font)              Font shape `U/fontawesomebrands0/regular/n' tried instead on input line 130.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 141.
+(Font)              <10.95> on input line 148.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 141.
+(Font)              <8> on input line 148.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 141.
+(Font)              <6> on input line 148.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <9> on input line 144.
+(Font)              <9> on input line 151.
 
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
@@ -397,20 +397,20 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `Roel_CV_SM1.out' has not changed.
-(rerunfilecheck)             Checksum: 8FD836CB34D1857AAC8E184A868C28CE;406.
+(rerunfilecheck)             Checksum: 78B1C1D266B7884E1DCA8AC92AF51110;484.
  ) 
 Here is how much of TeX's memory you used:
- 15110 strings out of 467871
- 264365 string characters out of 5418376
+ 15112 strings out of 467871
+ 264385 string characters out of 5418376
  685889 words of memory out of 5000000
- 43769 multiletter control sequences out of 15000+600000
+ 43770 multiletter control sequences out of 15000+600000
  663509 words of font info for 74 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,11n,79p,419b,496s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,11n,79p,721b,496s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/fira/FiraMono-Regular.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Brands-Regular.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-gyre/qhvb.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-gyre/qhvr.pfb><C:/Users/rjvie/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-gyre/qhvri.pfb>
-Output written on Roel_CV_SM1.pdf (1 page, 166008 bytes).
+Output written on Roel_CV_SM1.pdf (1 page, 166383 bytes).
 PDF statistics:
- 76 PDF objects out of 1000 (max. 8388607)
- 6 named destinations out of 1000 (max. 500000)
- 33 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 82 PDF objects out of 1000 (max. 8388607)
+ 7 named destinations out of 1000 (max. 500000)
+ 41 words of extra memory for PDF output out of 10000 (max. 10000000)
 
